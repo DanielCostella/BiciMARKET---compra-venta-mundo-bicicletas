@@ -39,9 +39,14 @@ Este repositorio contiene el frontend de la plataforma BiciMARKET, una aplicaci�
 5. Accede a `http://localhost:5173` en tu navegador.
 
 ## Captura de pantalla
-A continuación se muestra una imagen del frontend en funcionamiento:
 
+### Vista principal
 ![Vista principal de BiciMARKET](screenshot-local.jpg)
+
+### Publicación de un artículo
+El formulario de publicación permite cargar título, descripción, precio, categoría, subcategoría e imagen del producto. Así se ve el proceso de alta de un nuevo artículo:
+
+![Publicación de un artículo en BiciMARKET](screenshot-publicacion.jpg)
 
 ## Notas
 - Recuerda colocar la imagen de fondo `fondo-bici.jpg` en la carpeta `/public`.
